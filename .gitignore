@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.so
+*.pt
+*.npy
+*.npz
+*.bin
+*.log
+*.safetensors
+cal.cpp
+.env
+*.pem
